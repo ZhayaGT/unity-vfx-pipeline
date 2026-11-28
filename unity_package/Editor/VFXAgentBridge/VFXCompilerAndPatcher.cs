@@ -25,6 +25,7 @@ namespace VFXAgentBridge
                     warnings = new[] { $"Payload file not found: '{payloadFilePath}'" }
                 });
             }
+            AssetDatabase.Refresh();
             string payloadJson = File.ReadAllText(payloadFilePath);
             return CompileOrPatchJson(mode, targetPath, payloadJson);
         }
