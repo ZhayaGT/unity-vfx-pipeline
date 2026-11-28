@@ -7,12 +7,17 @@ and extracts a dominant color palette + blend-mode heuristic using numpy K-Means
 
 from __future__ import annotations
 
+import shutil
+import subprocess
+import tempfile
 from dataclasses import asdict, dataclass
 from pathlib import Path
-from typing import List, Sequence, Tuple
+from typing import List, Optional, Sequence, Tuple
 
 import numpy as np
 from PIL import Image, ImageDraw, ImageSequence
+
+VIDEO_EXTS = {".mp4", ".webm", ".mov", ".mkv", ".avi"}
 
 
 @dataclass(frozen=True)
@@ -144,12 +149,121 @@ def _build_2x2_grid(frames: Sequence[Image.Image], tile_size: int = 384) -> Imag
     return canvas
 
 
+def download_reference_url(
+    url: str,
+    output_dir: str | Path,
+) -> Tuple[Path, Optional[str]]:
+    """Downloads low-res video stream via yt-dlp without audio and fetches video title."""
+    yt_dlp = shutil.which("yt-dlp")
+    if not yt_dlp:
+        raise RuntimeError(
+            "yt-dlp is required to process video URLs. Install yt-dlp or provide a local clip."
+        )
+    out_dir = Path(output_dir)
+    out_dir.mkdir(parents=True, exist_ok=True)
+    title_proc = subprocess.run(
+        [yt_dlp, "--no-playlist", "--get-title", url],
+        capture_output=True,
+        text=True,
+        timeout=30,
+    )
+    title = title_proc.stdout.strip() if title_proc.returncode == 0 else None
+
+    out_tpl = str(out_dir / "url_ref.%(ext)s")
+    dl_proc = subprocess.run(
+        [
+            yt_dlp,
+            "--no-playlist",
+            "-f",
+            "bestvideo[height<=480]/worstvideo/best[height<=480]/best",
+            "--max-filesize",
+            "25M",
+            "-o",
+            out_tpl,
+            url,
+        ],
+        capture_output=True,
+        text=True,
+        timeout=90,
+    )
+    if dl_proc.returncode != 0:
+        raise RuntimeError(f"yt-dlp failed: {dl_proc.stderr.strip()}")
+
+    downloaded = sorted(out_dir.glob("url_ref.*"), key=lambda p: p.stat().st_mtime, reverse=True)
+    if not downloaded:
+        raise RuntimeError("yt-dlp completed but no video file was written")
+    return downloaded[0], title
+
+
+def sample_video_keyframes(
+    video_path: Path,
+    tile_size: int = 384,
+    fps: int = 4,
+) -> List[Image.Image]:
+    """Extracts 4 chronological keyframes covering the strongest active VFX burst."""
+    ffmpeg = shutil.which("ffmpeg")
+    if not ffmpeg:
+        raise RuntimeError("ffmpeg is required to sample keyframes from video files.")
+
+    with tempfile.TemporaryDirectory() as tmp:
+        tmp_dir = Path(tmp)
+        subprocess.run(
+            [
+                ffmpeg,
+                "-y",
+                "-i",
+                str(video_path),
+                "-vf",
+                f"fps={fps},scale={tile_size}:-1",
+                str(tmp_dir / "f_%04d.png"),
+            ],
+            capture_output=True,
+            check=True,
+            timeout=60,
+        )
+        frame_files = sorted(tmp_dir.glob("f_*.png"))
+        if not frame_files:
+            raise RuntimeError(f"No frames extracted from {video_path}")
+
+        arrs = [np.asarray(Image.open(f).convert("RGB"), dtype=np.float32) for f in frame_files]
+        if len(arrs) <= 4:
+            return [Image.open(f).copy() for f in frame_files]
+
+        bg = np.median(np.stack(arrs, axis=0), axis=0)
+        fg_energy = [float(np.mean(np.abs(a - bg))) for a in arrs]
+        peak = int(np.argmax(fg_energy))
+        thresh = 0.25 * fg_energy[peak]
+
+        cluster = [peak]
+        for i in range(peak - 1, -1, -1):
+            if fg_energy[i] >= thresh:
+                cluster.insert(0, i)
+            else:
+                break
+        for i in range(peak + 1, len(arrs)):
+            if fg_energy[i] >= thresh:
+                cluster.append(i)
+            else:
+                break
+
+        if len(cluster) < 4:
+            start = max(0, peak - 1)
+            end = min(len(arrs) - 1, start + 3)
+            picks = list(range(start, end + 1))
+        else:
+            picks = [
+                cluster[min(len(cluster) - 1, int(round(q * (len(cluster) - 1))))]
+                for q in (0.0, 0.33, 0.66, 1.0)
+            ]
+        return [Image.open(frame_files[i]).copy() for i in picks]
+
+
 def preprocess_reference(
     input_paths: Sequence[str | Path],
     output_dir: str | Path,
     max_edge: int = 768,
 ) -> VisualPreprocessResult:
-    """Processes an image, animated GIF/WebP, or keyframe sequence into a single VLM-ready PNG."""
+    """Processes an image, video, animated GIF/WebP, or keyframe sequence into a single VLM-ready PNG."""
     if not input_paths:
         raise ValueError("At least one reference path is required")
 
@@ -158,7 +272,9 @@ def preprocess_reference(
     first_path = Path(input_paths[0])
 
     frames: List[Image.Image] = []
-    if len(input_paths) == 1:
+    if len(input_paths) == 1 and first_path.suffix.lower() in VIDEO_EXTS:
+        frames = sample_video_keyframes(first_path, tile_size=max_edge // 2)
+    elif len(input_paths) == 1:
         with Image.open(first_path) as im:
             n_frames = getattr(im, "n_frames", 1)
             if n_frames > 1:

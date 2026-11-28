@@ -18,7 +18,7 @@ from pydantic import ValidationError
 from .catalog_indexer import DEFAULT_VFXMENTO_ROOT, VFXMentoCatalogIndex
 from .linter import TechArtBudget, lint_vfx_patch, lint_vfx_spec
 from .orchestrator import VFXPipelineOrchestrator
-from .preprocess import preprocess_reference
+from .preprocess import download_reference_url, preprocess_reference
 from .schemas import CompactVFXAST, VFXPatch, VFXSpec
 from .vfxmento_runner import VFXMentoAssetCacheRunner
 
@@ -44,19 +44,29 @@ def cmd_prep(args: argparse.Namespace) -> int:
     if not catalog.texture_ids:
         catalog.build_base_index()
 
+    ref_paths = list(args.ref) if args.ref else []
+    url_title: Optional[str] = None
+    if args.url:
+        dl_video, url_title = download_reference_url(args.url, work_dir / "downloads")
+        ref_paths = [str(dl_video)]
+
+    query_text = args.query or url_title or "vfx burst"
+
     visual_info = None
-    if args.ref:
+    if ref_paths:
         visual_info = preprocess_reference(
-            args.ref, work_dir / "preprocessed", max_edge=args.max_edge
+            ref_paths, work_dir / "preprocessed", max_edge=args.max_edge
         )
 
     candidates = catalog.retrieve_candidates(
-        args.query, top_textures=args.top_textures, top_models=args.top_models
+        query_text, top_textures=args.top_textures, top_models=args.top_models
     )
 
     prep_context: Dict[str, Any] = {
         "mode": "modify" if args.ast else "create",
-        "query": args.query,
+        "query": query_text,
+        "source_url": args.url,
+        "source_title": url_title,
         "visual_hints": visual_info.to_compact_prompt_dict() if visual_info else None,
         "vfxmento_candidates": candidates,
     }
@@ -73,6 +83,7 @@ def cmd_prep(args: argparse.Namespace) -> int:
         "status": "ok",
         "prep_context_path": str(out_path.resolve()),
         "processed_image_path": visual_info.processed_image_path if visual_info else None,
+        "source_title": url_title,
         "texture_candidates": len(candidates["textures"]),
         "model_candidates": len(candidates["models"]),
     }
@@ -175,8 +186,9 @@ def build_parser() -> argparse.ArgumentParser:
     p_idx.set_defaults(func=cmd_index)
 
     p_prep = sub.add_parser("prep", help="Preprocess media + extract top-K catalog candidates.")
-    p_prep.add_argument("--query", required=True, help="Short VFX description for catalog retrieval.")
-    p_prep.add_argument("--ref", nargs="*", help="Reference image(s) or GIF path(s).")
+    p_prep.add_argument("--query", help="Short VFX description for catalog retrieval.")
+    p_prep.add_argument("--ref", nargs="*", help="Reference image(s), video, or GIF path(s).")
+    p_prep.add_argument("--url", help="YouTube or video URL to download low-res and sample keyframes.")
     p_prep.add_argument("--ast", help="Optional CompactVFXAST JSON path for modify mode.")
     p_prep.add_argument("--work-dir", default="work")
     p_prep.add_argument("--max-edge", type=int, default=768)

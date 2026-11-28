@@ -29,7 +29,8 @@ Follow this strict 4-step workflow to minimize token usage and guarantee determi
    ```bash
    python "<SKILL_DIR>/scripts/vfx_cli.py" prep \
      --query "<short effect keywords>" \
-     --ref "<optional path/to/ref.png or .gif>" \
+     --ref "<optional local image/gif/video>" \
+     --url "<optional YouTube or video URL>" \
      --ast "<optional Temp/vfx_work/ast.json>" \
      --work-dir "<UnityProject>/Temp/vfx_work"
    ```
