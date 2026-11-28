@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "unity-vfx-pipeline"
+version = "0.1.0"
+description = "Token-efficient, deterministic AI VFX pipeline for Unity 6.3 URP and VFXMento via Antigravity."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+    "pillow>=10.0",
+    "pydantic>=2.0",
+]
+
+[project.scripts]
+vfx-cli = "vfx_pipeline.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["vfx_pipeline*"]

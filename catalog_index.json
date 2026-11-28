@@ -1,0 +1,3670 @@
+{
+  "textures": {
+    "Glow": {
+      "id": "Glow",
+      "name": "Glow",
+      "category": "radial",
+      "description": "Bright core with an adjustable halo and round-to-square falloff. Can also be used as a mask.",
+      "params": null
+    },
+    "Rings": {
+      "id": "Rings",
+      "name": "Rings",
+      "category": "radial",
+      "description": "Evenly spaced concentric rings. Adjust the waveform, distortion, and inward or outward flow.",
+      "params": null
+    },
+    "Vignette": {
+      "id": "Vignette",
+      "name": "Vignette",
+      "category": "radial",
+      "description": "Bright center with darkened edges. Blend between circular and square falloff.",
+      "params": null
+    },
+    "Crescent": {
+      "id": "Crescent",
+      "name": "Crescent",
+      "category": "radial",
+      "description": "Rotatable crescent with adjustable glow.",
+      "params": null
+    },
+    "MetaBalls": {
+      "id": "MetaBalls",
+      "name": "Meta Balls",
+      "category": "radial",
+      "description": "Liquid spheres that merge together like mercury.",
+      "params": null
+    },
+    "Star": {
+      "id": "Star",
+      "name": "Star",
+      "category": "shape",
+      "description": "Straight or curved star edges with adjustable points, inner and outer radii, rounding, outline, and glow.",
+      "params": null
+    },
+    "Polygon": {
+      "id": "Polygon",
+      "name": "Polygon",
+      "category": "shape",
+      "description": "Regular polygon with 3\u201320 sides, optional outline, and glow.",
+      "params": null
+    },
+    "HexGridRadial": {
+      "id": "HexGridRadial",
+      "name": "Hex Grid Radial",
+      "category": "shape",
+      "description": "Hexagonal honeycomb pattern for science-fiction interfaces.",
+      "params": null
+    },
+    "Rectangle": {
+      "id": "Rectangle",
+      "name": "Rectangle",
+      "category": "shape",
+      "description": "Rectangle with adjustable rounding and rotation.",
+      "params": null
+    },
+    "Checker": {
+      "id": "Checker",
+      "name": "Checker",
+      "category": "shape",
+      "description": "Standard checkerboard for seamless backgrounds.",
+      "params": null
+    },
+    "GradientChecker": {
+      "id": "GradientChecker",
+      "name": "Gradient Checker",
+      "category": "shape",
+      "description": "Checkerboard with a soft gradient inside each cell.",
+      "params": null
+    },
+    "RoundChecker": {
+      "id": "RoundChecker",
+      "name": "Round Checker",
+      "category": "shape",
+      "description": "Checkerboard with adjustable roundness: 0 for squares, 1 for circles.",
+      "params": null
+    },
+    "DiamondChecker": {
+      "id": "DiamondChecker",
+      "name": "Diamond Checker",
+      "category": "shape",
+      "description": "Diamond checkerboard with adjustable roundness.",
+      "params": null
+    },
+    "Spark": {
+      "id": "Spark",
+      "name": "Spark",
+      "category": "shape",
+      "description": "Multi-ray spark for impact flashes and bright points.",
+      "params": null
+    },
+    "Flare": {
+      "id": "Flare",
+      "name": "Flare",
+      "category": "shape",
+      "description": "Soft light spot without spikes, suitable for bloom.",
+      "params": null
+    },
+    "Cross": {
+      "id": "Cross",
+      "name": "Cross",
+      "category": "shape",
+      "description": "Horizontal and vertical light streaks for targeting markers.",
+      "params": null
+    },
+    "Glare": {
+      "id": "Glare",
+      "name": "Glare",
+      "category": "shape",
+      "description": "Bright central light with several long, thin rays.",
+      "params": null
+    },
+    "StarFlare": {
+      "id": "StarFlare",
+      "name": "Star Flare",
+      "category": "shape",
+      "description": "Four-point lens flare with a soft halo.",
+      "params": null
+    },
+    "RayBurst": {
+      "id": "RayBurst",
+      "name": "Ray Burst",
+      "category": "shape",
+      "description": "Radial beams with adjustable rotation and falloff.",
+      "params": null
+    },
+    "Burst": {
+      "id": "Burst",
+      "name": "Burst",
+      "category": "shape",
+      "description": "Irregular noise-driven burst for explosion centers.",
+      "params": null
+    },
+    "ImpactLines": {
+      "id": "ImpactLines",
+      "name": "Impact Lines",
+      "category": "shape",
+      "description": "Comic-style converging lines for impacts and action effects.",
+      "params": null
+    },
+    "RadialLines": {
+      "id": "RadialLines",
+      "name": "Radial Lines",
+      "category": "shape",
+      "description": "Uniform radial lines for dials and backgrounds.",
+      "params": null
+    },
+    "SpiralV2": {
+      "id": "SpiralV2",
+      "name": "Spiral V2",
+      "category": "shape",
+      "description": "Smooth spiral with adjustable arm count and rotation speed.",
+      "params": null
+    },
+    "Swirl": {
+      "id": "Swirl",
+      "name": "Swirl",
+      "category": "shape",
+      "description": "Swirling texture that tightens toward the center.",
+      "params": null
+    },
+    "GodRay": {
+      "id": "GodRay",
+      "name": "God Ray",
+      "category": "shape",
+      "description": "Angled volumetric rays for backlighting and light shafts.",
+      "params": null
+    },
+    "StarBurst": {
+      "id": "StarBurst",
+      "name": "Star Burst",
+      "category": "shape",
+      "description": "Sharp starburst with short light rays.",
+      "params": null
+    },
+    "Flower": {
+      "id": "Flower",
+      "name": "Flower",
+      "category": "shape",
+      "description": "Petal-shaped light with adjustable count, radius, and phase.",
+      "params": null
+    },
+    "Spiral": {
+      "id": "Spiral",
+      "name": "Spiral",
+      "category": "shape",
+      "description": "Thin logarithmic spiral for magic-circle outlines.",
+      "params": null
+    },
+    "Energy": {
+      "id": "Energy",
+      "name": "Energy",
+      "category": "shape",
+      "description": "Irregular flowing texture for energy fields.",
+      "params": null
+    },
+    "Bokeh": {
+      "id": "Bokeh",
+      "name": "Bokeh",
+      "category": "shape",
+      "description": "Circular out-of-focus lights with varying sizes.",
+      "params": null
+    },
+    "Shimmer": {
+      "id": "Shimmer",
+      "name": "Shimmer",
+      "category": "shape",
+      "description": "Small stars that flicker independently.",
+      "params": null
+    },
+    "VoronoiFluid": {
+      "id": "VoronoiFluid",
+      "name": "Voronoi Fluid",
+      "category": "shape",
+      "description": "Flowing network formed by cell boundaries.",
+      "params": null
+    },
+    "Speckle": {
+      "id": "Speckle",
+      "name": "Speckle",
+      "category": "shape",
+      "description": "Scattered particles for dust and splashes, with adjustable size variation.",
+      "params": null
+    },
+    "SlashTrail": {
+      "id": "SlashTrail",
+      "name": "Slash Trail",
+      "category": "shape",
+      "description": "Legacy slash with body and bright blade in one layer. U follows its length; V runs inward from the blade.",
+      "params": null
+    },
+    "SlashBody": {
+      "id": "SlashBody",
+      "name": "Slash Body",
+      "category": "slash",
+      "description": "Separate slash body with a B\u00e9zier outline, wisps, and directional shading. Does not include the bright blade.",
+      "params": null
+    },
+    "SlashHighlight": {
+      "id": "SlashHighlight",
+      "name": "Slash Highlight",
+      "category": "slash",
+      "description": "Separate upper blade highlight with downward feathering. Uses additive blending by default.",
+      "params": null
+    },
+    "SlashContour": {
+      "id": "SlashContour",
+      "name": "Slash Contour",
+      "category": "slash",
+      "description": "Left outline highlight. Use a Highlight slash layer for the upper blade.",
+      "params": null
+    },
+    "GroundCrack": {
+      "id": "GroundCrack",
+      "name": "Ground Crack",
+      "category": "shape",
+      "description": "Radial or elongated ground-crack mask with jagged edges, branches, tips, and a gray rock rim. Use for opacity or glow.",
+      "params": null
+    },
+    "SDBlueNoiseFast": {
+      "id": "SDBlueNoiseFast",
+      "name": "SD Blue Noise Fast",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "SDGaussianNoise": {
+      "id": "SDGaussianNoise",
+      "name": "SD Gaussian Noise",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "SDPlasma": {
+      "id": "SDPlasma",
+      "name": "SD Plasma",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "SDGaussianSpots1": {
+      "id": "SDGaussianSpots1",
+      "name": "SD Gaussian Spots1",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "SDGaussianSpots2": {
+      "id": "SDGaussianSpots2",
+      "name": "SD Gaussian Spots2",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "SDMicroscopeView": {
+      "id": "SDMicroscopeView",
+      "name": "SD Microscope View",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "SDWaveform1": {
+      "id": "SDWaveform1",
+      "name": "SD Waveform1",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "SDMessyFibers4": {
+      "id": "SDMessyFibers4",
+      "name": "SD Messy Fibers4",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "SDFur1": {
+      "id": "SDFur1",
+      "name": "SD Fur1",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "SDFur2": {
+      "id": "SDFur2",
+      "name": "SD Fur2",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "SDFur3": {
+      "id": "SDFur3",
+      "name": "SD Fur3",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "SDMessyFibers1": {
+      "id": "SDMessyFibers1",
+      "name": "SD Messy Fibers1",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "SDMessyFibers2": {
+      "id": "SDMessyFibers2",
+      "name": "SD Messy Fibers2",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "SDMessyFibers3": {
+      "id": "SDMessyFibers3",
+      "name": "SD Messy Fibers3",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "SDFluid": {
+      "id": "SDFluid",
+      "name": "SD Fluid",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "SDCrystal1": {
+      "id": "SDCrystal1",
+      "name": "SD Crystal1",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "SDCrystal2": {
+      "id": "SDCrystal2",
+      "name": "SD Crystal2",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "SDCreased": {
+      "id": "SDCreased",
+      "name": "SD Creased",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "SDScratchesGenerator": {
+      "id": "SDScratchesGenerator",
+      "name": "SD Scratches Generator",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "SDHerb": {
+      "id": "SDHerb",
+      "name": "SD Herb",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "SDGrunge001": {
+      "id": "SDGrunge001",
+      "name": "SD Grunge001",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "SDGrunge002": {
+      "id": "SDGrunge002",
+      "name": "SD Grunge002",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "SDGrunge013": {
+      "id": "SDGrunge013",
+      "name": "SD Grunge013",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "SDGrunge004": {
+      "id": "SDGrunge004",
+      "name": "SD Grunge004",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "SDGrunge005": {
+      "id": "SDGrunge005",
+      "name": "SD Grunge005",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "SDGrunge006": {
+      "id": "SDGrunge006",
+      "name": "SD Grunge006",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "SDGrunge007": {
+      "id": "SDGrunge007",
+      "name": "SD Grunge007",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "SDGrunge012": {
+      "id": "SDGrunge012",
+      "name": "SD Grunge012",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "SDGrunge011": {
+      "id": "SDGrunge011",
+      "name": "SD Grunge011",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "SDGrunge008": {
+      "id": "SDGrunge008",
+      "name": "SD Grunge008",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "SDGrunge009": {
+      "id": "SDGrunge009",
+      "name": "SD Grunge009",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "SDGrunge010": {
+      "id": "SDGrunge010",
+      "name": "SD Grunge010",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "SDPavement": {
+      "id": "SDPavement",
+      "name": "SD Pavement",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "SDDirtParticles": {
+      "id": "SDDirtParticles",
+      "name": "SD Dirt Particles",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "SDDirtFragments": {
+      "id": "SDDirtFragments",
+      "name": "SD Dirt Fragments",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "SDFur4": {
+      "id": "SDFur4",
+      "name": "SD Fur4",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "SDLegacyScratches1": {
+      "id": "SDLegacyScratches1",
+      "name": "SD Legacy Scratches1",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "SDLegacyScratches2": {
+      "id": "SDLegacyScratches2",
+      "name": "SD Legacy Scratches2",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "SDLegacyPaperPath": {
+      "id": "SDLegacyPaperPath",
+      "name": "SD Legacy Paper Path",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "CrossGrid": {
+      "id": "CrossGrid",
+      "name": "Cross Grid",
+      "category": "pattern",
+      "description": "Square grid with a cross in each cell for interface backgrounds.",
+      "params": null
+    },
+    "SquareGrid": {
+      "id": "SquareGrid",
+      "name": "Square Grid",
+      "category": "pattern",
+      "description": "Clean square grid lines for interface backgrounds.",
+      "params": null
+    },
+    "PyramidPattern": {
+      "id": "PyramidPattern",
+      "name": "Pyramid Pattern",
+      "category": "pattern",
+      "description": "Raised diamond pattern for embossing and relief.",
+      "params": null
+    },
+    "RandomTiles": {
+      "id": "RandomTiles",
+      "name": "Random Tiles",
+      "category": "pattern",
+      "description": "Tile grid with a random brightness for each cell.",
+      "params": null
+    },
+    "SquareGridDash": {
+      "id": "SquareGridDash",
+      "name": "Square Grid Dash",
+      "category": "pattern",
+      "description": "Dashed square grid for technical interfaces.",
+      "params": null
+    },
+    "Dots": {
+      "id": "Dots",
+      "name": "Dots",
+      "category": "pattern",
+      "description": "Dot array with adjustable rows, columns, position and size variation, and shape. Supports custom dot images.",
+      "params": null
+    },
+    "Zigzag": {
+      "id": "Zigzag",
+      "name": "Zigzag",
+      "category": "pattern",
+      "description": "Zigzag stripes for borders and fabric.",
+      "params": null
+    },
+    "Crosshatch": {
+      "id": "Crosshatch",
+      "name": "Crosshatch",
+      "category": "pattern",
+      "description": "Intersecting diagonal lines for hatching and shading.",
+      "params": null
+    },
+    "TriGrid": {
+      "id": "TriGrid",
+      "name": "Tri Grid",
+      "category": "pattern",
+      "description": "Three-direction grid for triangular surfaces and backgrounds.",
+      "params": null
+    },
+    "Bricks": {
+      "id": "Bricks",
+      "name": "Bricks",
+      "category": "pattern",
+      "description": "Staggered brick wall with adjustable mortar width and offset.",
+      "params": null
+    },
+    "Scanline": {
+      "id": "Scanline",
+      "name": "Scanline",
+      "category": "pattern",
+      "description": "Horizontal or vertical brightness bands for CRT and surveillance effects.",
+      "params": null
+    },
+    "FlowLines": {
+      "id": "FlowLines",
+      "name": "Flow Lines",
+      "category": "pattern",
+      "description": "Noise-distorted lines for flowing textures.",
+      "params": null
+    },
+    "Fabric": {
+      "id": "Fabric",
+      "name": "Fabric",
+      "category": "pattern",
+      "description": "Interlaced warp and weft fabric texture.",
+      "params": null
+    },
+    "PolarDots": {
+      "id": "PolarDots",
+      "name": "Polar Dots",
+      "category": "pattern",
+      "description": "Dots arranged on concentric rings for dials and radar backgrounds.",
+      "params": null
+    },
+    "Weave": {
+      "id": "Weave",
+      "name": "Weave",
+      "category": "pattern",
+      "description": "Alternating over-and-under woven pattern.",
+      "params": null
+    },
+    "Halftone": {
+      "id": "Halftone",
+      "name": "Halftone",
+      "category": "pattern",
+      "description": "Print-style halftone with dot sizes driven by the underlying brightness.",
+      "params": null
+    },
+    "SweepGradient": {
+      "id": "SweepGradient",
+      "name": "Sweep Gradient",
+      "category": "gradient",
+      "description": "Angular gradient around the center for fans and radar sweeps.",
+      "params": null
+    },
+    "GradationLinear": {
+      "id": "GradationLinear",
+      "name": "Gradation Linear",
+      "category": "gradient",
+      "description": "Single-direction linear gradient across the canvas without repetition.",
+      "params": null
+    },
+    "GradationReflect": {
+      "id": "GradationReflect",
+      "name": "Gradation Reflect",
+      "category": "gradient",
+      "description": "Reflected gradient for symmetric transitions.",
+      "params": null
+    },
+    "GradationReflectAsymmetric": {
+      "id": "GradationReflectAsymmetric",
+      "name": "Gradation Reflect Asymmetric",
+      "category": "gradient",
+      "description": "Reflected gradient with independent left and right falloff and contrast. Higher falloff darkens faster; contrast above 1 increases definition. Both sides rotate together.",
+      "params": null
+    },
+    "GradationRepeat": {
+      "id": "GradationRepeat",
+      "name": "Gradation Repeat",
+      "category": "gradient",
+      "description": "Repeating sawtooth gradient for striped transitions.",
+      "params": null
+    },
+    "BevelSquare": {
+      "id": "BevelSquare",
+      "name": "Bevel Square",
+      "category": "gradient",
+      "description": "Beveled square with directional lighting.",
+      "params": null
+    },
+    "Grain": {
+      "id": "Grain",
+      "name": "Grain",
+      "category": "noise",
+      "description": "Per-pixel grain for film noise and surface texture.",
+      "params": null
+    },
+    "PerlinNoise": {
+      "id": "PerlinNoise",
+      "name": "Perlin Noise",
+      "category": "noise",
+      "description": "Smooth gradient noise for base textures and distortion.",
+      "params": null
+    },
+    "FbmNoise": {
+      "id": "FbmNoise",
+      "name": "Fbm Noise",
+      "category": "noise",
+      "description": "Layered noise for procedural base textures.",
+      "params": null
+    },
+    "SDClouds1": {
+      "id": "SDClouds1",
+      "name": "SD Clouds1",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "SDClouds2": {
+      "id": "SDClouds2",
+      "name": "SD Clouds2",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "SDBnWSpots1": {
+      "id": "SDBnWSpots1",
+      "name": "SD Bn W Spots1",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "SDClouds3": {
+      "id": "SDClouds3",
+      "name": "SD Clouds3",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "SDBnWSpots3": {
+      "id": "SDBnWSpots3",
+      "name": "SD Bn W Spots3",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "SDFractalSum3": {
+      "id": "SDFractalSum3",
+      "name": "SD Fractal Sum3",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "SDFractalSum4": {
+      "id": "SDFractalSum4",
+      "name": "SD Fractal Sum4",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "SDFractalSumBase": {
+      "id": "SDFractalSumBase",
+      "name": "SD Fractal Sum Base",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "SDFractalSum1": {
+      "id": "SDFractalSum1",
+      "name": "SD Fractal Sum1",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "SDFractalSum2": {
+      "id": "SDFractalSum2",
+      "name": "SD Fractal Sum2",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "SDBnWSpots2": {
+      "id": "SDBnWSpots2",
+      "name": "SD Bn W Spots2",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "SDMoistureNoise": {
+      "id": "SDMoistureNoise",
+      "name": "SD Moisture Noise",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "SDDirtGradient": {
+      "id": "SDDirtGradient",
+      "name": "SD Dirt Gradient",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "DistortionWave": {
+      "id": "DistortionWave",
+      "name": "Distortion Wave",
+      "category": "noise",
+      "description": "Noise-distorted sine stripes for fluid and heat-wave effects.",
+      "params": null
+    },
+    "StripeNoise": {
+      "id": "StripeNoise",
+      "name": "Stripe Noise",
+      "category": "noise",
+      "description": "Combined stripes and noise for brushed surfaces and wood grain.",
+      "params": null
+    },
+    "ToxicCloud": {
+      "id": "ToxicCloud",
+      "name": "Toxic Cloud",
+      "category": "noise",
+      "description": "Dense fog that rises upward.",
+      "params": null
+    },
+    "GeoRelief": {
+      "id": "GeoRelief",
+      "name": "Geo Relief",
+      "category": "noise",
+      "description": "Lit terrain height field for ground and rock surfaces.",
+      "params": null
+    },
+    "Smoke": {
+      "id": "Smoke",
+      "name": "Smoke",
+      "category": "noise",
+      "description": "Volumetric-looking smoke with adjustable density and spread.",
+      "params": null
+    },
+    "WaterTurbulence": {
+      "id": "WaterTurbulence",
+      "name": "Water Turbulence",
+      "category": "noise",
+      "description": "Turbulent water texture for ripples and refraction.",
+      "params": null
+    },
+    "Electric": {
+      "id": "Electric",
+      "name": "Electric",
+      "category": "noise",
+      "description": "Horizontally flowing arcs for electrical backgrounds.",
+      "params": null
+    },
+    "SimplexNoise": {
+      "id": "SimplexNoise",
+      "name": "Simplex Noise",
+      "category": "noise",
+      "description": "Even gradient noise without a visible square grid.",
+      "params": null
+    },
+    "Lava": {
+      "id": "Lava",
+      "name": "Lava",
+      "category": "noise",
+      "description": "Glowing lava cracks with adjustable threshold and sharpness.",
+      "params": null
+    },
+    "Wrinkle": {
+      "id": "Wrinkle",
+      "name": "Wrinkle",
+      "category": "noise",
+      "description": "Wrinkled relief for leather and folded-paper textures.",
+      "params": null
+    },
+    "Crystal": {
+      "id": "Crystal",
+      "name": "Crystal",
+      "category": "noise",
+      "description": "Multiscale cellular crystals for ice and minerals.",
+      "params": null
+    },
+    "AbsNoise": {
+      "id": "AbsNoise",
+      "name": "Abs Noise",
+      "category": "noise",
+      "description": "Absolute-value noise for hard-edged turbulence.",
+      "params": null
+    },
+    "FractalCamo": {
+      "id": "FractalCamo",
+      "name": "Fractal Camo",
+      "category": "noise",
+      "description": "Layered, quantized camouflage patches.",
+      "params": null
+    },
+    "PlasmaV2": {
+      "id": "PlasmaV2",
+      "name": "Plasma V2",
+      "category": "noise",
+      "description": "Flowing plasma for energy and psychedelic backgrounds.",
+      "params": null
+    },
+    "Squiggles": {
+      "id": "Squiggles",
+      "name": "Squiggles",
+      "category": "noise",
+      "description": "Wavering thin lines for hand-drawn strokes.",
+      "params": null
+    },
+    "Grunge": {
+      "id": "Grunge",
+      "name": "Grunge",
+      "category": "noise",
+      "description": "Aged, dirty texture with alpha output.",
+      "params": null
+    },
+    "GrungeV2": {
+      "id": "GrungeV2",
+      "name": "Grunge V2",
+      "category": "noise",
+      "description": "Fine scratches and stains for worn surfaces.",
+      "params": null
+    },
+    "CellularEdge": {
+      "id": "CellularEdge",
+      "name": "Cellular Edge",
+      "category": "noise",
+      "description": "Cell boundaries for cell walls and cracked backgrounds.",
+      "params": null
+    },
+    "Twirl": {
+      "id": "Twirl",
+      "name": "Twirl",
+      "category": "noise",
+      "description": "Noise twisted around its center for swirl distortion.",
+      "params": null
+    },
+    "CosmicPortal": {
+      "id": "CosmicPortal",
+      "name": "Cosmic Portal",
+      "category": "noise",
+      "description": "Inward-spinning vortex for portals and black holes.",
+      "params": null
+    },
+    "Wormhole": {
+      "id": "Wormhole",
+      "name": "Wormhole",
+      "category": "noise",
+      "description": "Accretion disk with an open center for black holes and portals.",
+      "params": null
+    },
+    "Plasma": {
+      "id": "Plasma",
+      "name": "Plasma",
+      "category": "natural",
+      "description": "Three-sine plasma pattern for psychedelic backgrounds.",
+      "params": null
+    },
+    "MarbleNoise": {
+      "id": "MarbleNoise",
+      "name": "Marble Noise",
+      "category": "natural",
+      "description": "Noise-distorted marble veins for stone and jade.",
+      "params": null
+    },
+    "Fire": {
+      "id": "Fire",
+      "name": "Fire",
+      "category": "natural",
+      "description": "Rising flame body for fire cores.",
+      "params": null
+    },
+    "Cloud": {
+      "id": "Cloud",
+      "name": "Cloud",
+      "category": "natural",
+      "description": "Soft clouds with adjustable width, height, and ambient light.",
+      "params": null
+    },
+    "Caustics": {
+      "id": "Caustics",
+      "name": "Caustics",
+      "category": "natural",
+      "description": "Underwater light network for pools and reflected water light.",
+      "params": null
+    },
+    "Aurora": {
+      "id": "Aurora",
+      "name": "Aurora",
+      "category": "natural",
+      "description": "Flowing light bands for auroras and energy curtains.",
+      "params": null
+    },
+    "Flame": {
+      "id": "Flame",
+      "name": "Flame",
+      "category": "natural",
+      "description": "Single rising flame for small fires and lamps.",
+      "params": null
+    },
+    "PixelNoise": {
+      "id": "PixelNoise",
+      "name": "Pixel Noise",
+      "category": "digital",
+      "description": "Pixelated noise for glitches and retro screens.",
+      "params": null
+    },
+    "AnalogGlitch": {
+      "id": "AnalogGlitch",
+      "name": "Analog Glitch",
+      "category": "digital",
+      "description": "Horizontal displacement bands resembling VHS tape distortion.",
+      "params": null
+    },
+    "CyberBlock": {
+      "id": "CyberBlock",
+      "name": "Cyber Block",
+      "category": "digital",
+      "description": "Randomly flashing blocks for data panels and HUDs.",
+      "params": null
+    },
+    "Mosaic": {
+      "id": "Mosaic",
+      "name": "Mosaic",
+      "category": "digital",
+      "description": "Regular color-block mosaic for pixelated backgrounds.",
+      "params": null
+    },
+    "LaserBeam": {
+      "id": "LaserBeam",
+      "name": "Laser Beam",
+      "category": "digital",
+      "description": "Horizontal laser beams for scans and warning lines.",
+      "params": null
+    },
+    "GlitchBlock": {
+      "id": "GlitchBlock",
+      "name": "Glitch Block",
+      "category": "digital",
+      "description": "Random displaced blocks for data-corruption effects.",
+      "params": null
+    },
+    "VoronoiCell": {
+      "id": "VoronoiCell",
+      "name": "Voronoi Cell",
+      "category": "digital",
+      "description": "Cells with individual random grayscale values.",
+      "params": null
+    },
+    "Matrix": {
+      "id": "Matrix",
+      "name": "Matrix",
+      "category": "digital",
+      "description": "Falling characters for data-stream effects.",
+      "params": null
+    },
+    "Wood": {
+      "id": "Wood",
+      "name": "Wood",
+      "category": "digital",
+      "description": "Noise-distorted wood growth rings.",
+      "params": null
+    },
+    "AdvancedLightning": {
+      "id": "AdvancedLightning",
+      "name": "Advanced Lightning",
+      "category": "other",
+      "description": "Thin bright lightning trunk with draggable start, end, and intermediate points, multilevel branches, and tip falloff.",
+      "params": null
+    },
+    "SparkBurst": {
+      "id": "SparkBurst",
+      "name": "Spark Burst",
+      "category": "other",
+      "description": "Outward-flying sparks for impacts and explosions.",
+      "params": null
+    },
+    "VoronoiNoise": {
+      "id": "VoronoiNoise",
+      "name": "Voronoi Noise",
+      "category": "other",
+      "description": "Cellular distance noise for pebbles and bubbles.",
+      "params": null
+    },
+    "Cell": {
+      "id": "Cell",
+      "name": "Cell",
+      "category": "other",
+      "description": "Cell spheres with bright centers.",
+      "params": null
+    },
+    "Lightning": {
+      "id": "Lightning",
+      "name": "Lightning",
+      "category": "other",
+      "description": "Vertical lightning trunk with branches.",
+      "params": null
+    },
+    "Kaleido": {
+      "id": "Kaleido",
+      "name": "Kaleido",
+      "category": "other",
+      "description": "Mirrored noise folded into a kaleidoscope pattern.",
+      "params": null
+    },
+    "SymmetricNoise": {
+      "id": "SymmetricNoise",
+      "name": "Symmetric Noise",
+      "category": "other",
+      "description": "Noise mirrored around symmetry axes for magic circles and emblems.",
+      "params": null
+    },
+    "ImageLayer": {
+      "id": "ImageLayer",
+      "name": "Image Layer",
+      "category": "other",
+      "description": "Import a local image as a layer. Blend it, add post-processing, and include it in a local project backup.",
+      "params": null
+    },
+    "PanoramaImage": {
+      "id": "PanoramaImage",
+      "name": "Panorama Image",
+      "category": "other",
+      "description": "Import a 2:1 environment image, adjust its orientation, convert to HDR, and preview it in 3D.",
+      "params": null
+    },
+    "SequenceCompose": {
+      "id": "SequenceCompose",
+      "name": "Sequence Compose",
+      "category": "other",
+      "description": "Set rows and columns, then choose a source layer per cell. Frames run left to right, then top to bottom. Empty cells stay transparent; source layers can remain hidden.",
+      "params": null
+    },
+    "SmokeUpgrade": {
+      "id": "SmokeUpgrade",
+      "name": "Smoke Upgrade",
+      "category": "fluid",
+      "description": "Adjust smoke and fire settings, then simulate from a scene snapshot to create transparent sprite sheets.",
+      "params": null
+    },
+    "FluidSmoke": {
+      "id": "FluidSmoke",
+      "name": "Fluid Smoke",
+      "category": "fluid",
+      "description": "Low-resolution volumetric smoke with rise, curl, dissipation, and lighting controls. Cache the motion to create a sprite sheet.",
+      "params": null
+    },
+    "FluidFire": {
+      "id": "FluidFire",
+      "name": "Fluid Fire",
+      "category": "fluid",
+      "description": "Low-resolution volumetric fire with continuous burning and bursts. Cache the motion to create a sprite sheet.",
+      "params": null
+    },
+    "TrailSurface": {
+      "id": "TrailSurface",
+      "name": "Trail Surface",
+      "category": "particleTrail",
+      "description": "Folded particle-trail lines with continuous noise distortion and transparent PNG output.",
+      "params": null
+    },
+    "TrailMembrane": {
+      "id": "TrailMembrane",
+      "name": "Trail Membrane",
+      "category": "particleTrail",
+      "description": "Refractive particle-trail film with continuous noise distortion and transparent PNG output.",
+      "params": null
+    },
+    "TrailStrands": {
+      "id": "TrailStrands",
+      "name": "Trail Strands",
+      "category": "particleTrail",
+      "description": "Particle-trail filaments with continuous noise distortion and transparent PNG output.",
+      "params": null
+    },
+    "Circle": {
+      "id": "Circle",
+      "name": "Circle",
+      "category": "radial",
+      "description": "",
+      "params": null
+    },
+    "Ring": {
+      "id": "Ring",
+      "name": "Ring",
+      "category": "radial",
+      "description": "",
+      "params": null
+    },
+    "RadialGradient": {
+      "id": "RadialGradient",
+      "name": "Radial Gradient",
+      "category": "radial",
+      "description": "",
+      "params": null
+    },
+    "Sunburst": {
+      "id": "Sunburst",
+      "name": "Sunburst",
+      "category": "radial",
+      "description": "",
+      "params": null
+    },
+    "LensFlare": {
+      "id": "LensFlare",
+      "name": "Lens Flare",
+      "category": "radial",
+      "description": "",
+      "params": null
+    },
+    "RoundedRect": {
+      "id": "RoundedRect",
+      "name": "Rounded Rect",
+      "category": "shape",
+      "description": "",
+      "params": null
+    },
+    "Gear": {
+      "id": "Gear",
+      "name": "Gear",
+      "category": "shape",
+      "description": "",
+      "params": null
+    },
+    "Stripes": {
+      "id": "Stripes",
+      "name": "Stripes",
+      "category": "pattern",
+      "description": "",
+      "params": null
+    },
+    "Grid": {
+      "id": "Grid",
+      "name": "Grid",
+      "category": "pattern",
+      "description": "",
+      "params": null
+    },
+    "HexGrid": {
+      "id": "HexGrid",
+      "name": "Hex Grid",
+      "category": "pattern",
+      "description": "",
+      "params": null
+    },
+    "Waves": {
+      "id": "Waves",
+      "name": "Waves",
+      "category": "pattern",
+      "description": "",
+      "params": null
+    },
+    "LinearGradient": {
+      "id": "LinearGradient",
+      "name": "Linear Gradient",
+      "category": "gradient",
+      "description": "",
+      "params": null
+    },
+    "Sweep": {
+      "id": "Sweep",
+      "name": "Sweep",
+      "category": "gradient",
+      "description": "",
+      "params": null
+    },
+    "SquareGradient": {
+      "id": "SquareGradient",
+      "name": "Square Gradient",
+      "category": "gradient",
+      "description": "",
+      "params": null
+    },
+    "ValueNoise": {
+      "id": "ValueNoise",
+      "name": "Value Noise",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "FBM": {
+      "id": "FBM",
+      "name": "FBM",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "Turbulence": {
+      "id": "Turbulence",
+      "name": "Turbulence",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "VoronoiCells": {
+      "id": "VoronoiCells",
+      "name": "Voronoi Cells",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "VoronoiEdges": {
+      "id": "VoronoiEdges",
+      "name": "Voronoi Edges",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "Scanlines": {
+      "id": "Scanlines",
+      "name": "Scanlines",
+      "category": "digital",
+      "description": "",
+      "params": null
+    },
+    "PixelGrid": {
+      "id": "PixelGrid",
+      "name": "Pixel Grid",
+      "category": "digital",
+      "description": "",
+      "params": null
+    },
+    "ShockwaveRing": {
+      "id": "ShockwaveRing",
+      "name": "Shockwave Ring",
+      "category": "radial",
+      "description": "",
+      "params": null
+    },
+    "LightStreak": {
+      "id": "LightStreak",
+      "name": "Light Streak",
+      "category": "radial",
+      "description": "",
+      "params": null
+    },
+    "ArcRing": {
+      "id": "ArcRing",
+      "name": "Arc Ring",
+      "category": "radial",
+      "description": "",
+      "params": null
+    },
+    "PieSlice": {
+      "id": "PieSlice",
+      "name": "Pie Slice",
+      "category": "radial",
+      "description": "",
+      "params": null
+    },
+    "NovaBurst": {
+      "id": "NovaBurst",
+      "name": "Nova Burst",
+      "category": "radial",
+      "description": "",
+      "params": null
+    },
+    "RadialStreak": {
+      "id": "RadialStreak",
+      "name": "Radial Streak",
+      "category": "radial",
+      "description": "",
+      "params": null
+    },
+    "IrisBlades": {
+      "id": "IrisBlades",
+      "name": "Iris Blades",
+      "category": "radial",
+      "description": "",
+      "params": null
+    },
+    "DomeFalloff": {
+      "id": "DomeFalloff",
+      "name": "Dome Falloff",
+      "category": "radial",
+      "description": "",
+      "params": null
+    },
+    "RingPulse": {
+      "id": "RingPulse",
+      "name": "Ring Pulse",
+      "category": "radial",
+      "description": "",
+      "params": null
+    },
+    "Halo": {
+      "id": "Halo",
+      "name": "Halo",
+      "category": "radial",
+      "description": "",
+      "params": null
+    },
+    "CompassTick": {
+      "id": "CompassTick",
+      "name": "Compass Tick",
+      "category": "radial",
+      "description": "",
+      "params": null
+    },
+    "RadialBlurMask": {
+      "id": "RadialBlurMask",
+      "name": "Radial Blur Mask",
+      "category": "radial",
+      "description": "",
+      "params": null
+    },
+    "Ellipse": {
+      "id": "Ellipse",
+      "name": "Ellipse",
+      "category": "shape",
+      "description": "",
+      "params": null
+    },
+    "Capsule": {
+      "id": "Capsule",
+      "name": "Capsule",
+      "category": "shape",
+      "description": "",
+      "params": null
+    },
+    "RoundedPolygon": {
+      "id": "RoundedPolygon",
+      "name": "Rounded Polygon",
+      "category": "shape",
+      "description": "",
+      "params": null
+    },
+    "Squircle": {
+      "id": "Squircle",
+      "name": "Squircle",
+      "category": "shape",
+      "description": "",
+      "params": null
+    },
+    "Bell": {
+      "id": "Bell",
+      "name": "Bell",
+      "category": "shape",
+      "description": "",
+      "params": null
+    },
+    "ConeParaboloid": {
+      "id": "ConeParaboloid",
+      "name": "Cone Paraboloid",
+      "category": "shape",
+      "description": "",
+      "params": null
+    },
+    "Pyramid": {
+      "id": "Pyramid",
+      "name": "Pyramid",
+      "category": "shape",
+      "description": "",
+      "params": null
+    },
+    "Thorn": {
+      "id": "Thorn",
+      "name": "Thorn",
+      "category": "shape",
+      "description": "",
+      "params": null
+    },
+    "Blob": {
+      "id": "Blob",
+      "name": "Blob",
+      "category": "shape",
+      "description": "",
+      "params": null
+    },
+    "CloudShape": {
+      "id": "CloudShape",
+      "name": "Cloud Shape",
+      "category": "shape",
+      "description": "",
+      "params": null
+    },
+    "Splat": {
+      "id": "Splat",
+      "name": "Splat",
+      "category": "shape",
+      "description": "",
+      "params": null
+    },
+    "HandDrawn": {
+      "id": "HandDrawn",
+      "name": "Hand Drawn",
+      "category": "shape",
+      "description": "",
+      "params": null
+    },
+    "HeartLeafTeardrop": {
+      "id": "HeartLeafTeardrop",
+      "name": "Heart Leaf Teardrop",
+      "category": "shape",
+      "description": "",
+      "params": null
+    },
+    "BeveledShape": {
+      "id": "BeveledShape",
+      "name": "Beveled Shape",
+      "category": "shape",
+      "description": "",
+      "params": null
+    },
+    "FragmentChip": {
+      "id": "FragmentChip",
+      "name": "Fragment Chip",
+      "category": "shape",
+      "description": "",
+      "params": null
+    },
+    "SDFRing": {
+      "id": "SDFRing",
+      "name": "SDF Ring",
+      "category": "shape",
+      "description": "",
+      "params": null
+    },
+    "TrapezoidArc": {
+      "id": "TrapezoidArc",
+      "name": "Trapezoid Arc",
+      "category": "shape",
+      "description": "",
+      "params": null
+    },
+    "SpikeBurst": {
+      "id": "SpikeBurst",
+      "name": "Spike Burst",
+      "category": "shape",
+      "description": "",
+      "params": null
+    },
+    "Brick": {
+      "id": "Brick",
+      "name": "Brick",
+      "category": "pattern",
+      "description": "",
+      "params": null
+    },
+    "Herringbone": {
+      "id": "Herringbone",
+      "name": "Herringbone",
+      "category": "pattern",
+      "description": "",
+      "params": null
+    },
+    "BasketWeave": {
+      "id": "BasketWeave",
+      "name": "Basket Weave",
+      "category": "pattern",
+      "description": "",
+      "params": null
+    },
+    "Parquet": {
+      "id": "Parquet",
+      "name": "Parquet",
+      "category": "pattern",
+      "description": "",
+      "params": null
+    },
+    "Scales": {
+      "id": "Scales",
+      "name": "Scales",
+      "category": "pattern",
+      "description": "",
+      "params": null
+    },
+    "Knit": {
+      "id": "Knit",
+      "name": "Knit",
+      "category": "pattern",
+      "description": "",
+      "params": null
+    },
+    "Chainmail": {
+      "id": "Chainmail",
+      "name": "Chainmail",
+      "category": "pattern",
+      "description": "",
+      "params": null
+    },
+    "Truchet": {
+      "id": "Truchet",
+      "name": "Truchet",
+      "category": "pattern",
+      "description": "",
+      "params": null
+    },
+    "TriangleGrid": {
+      "id": "TriangleGrid",
+      "name": "Triangle Grid",
+      "category": "pattern",
+      "description": "",
+      "params": null
+    },
+    "DiamondGrid": {
+      "id": "DiamondGrid",
+      "name": "Diamond Grid",
+      "category": "pattern",
+      "description": "",
+      "params": null
+    },
+    "RoofTiles": {
+      "id": "RoofTiles",
+      "name": "Roof Tiles",
+      "category": "pattern",
+      "description": "",
+      "params": null
+    },
+    "PavingStone": {
+      "id": "PavingStone",
+      "name": "Paving Stone",
+      "category": "pattern",
+      "description": "",
+      "params": null
+    },
+    "CrossHatch": {
+      "id": "CrossHatch",
+      "name": "Cross Hatch",
+      "category": "pattern",
+      "description": "",
+      "params": null
+    },
+    "IslamicPattern": {
+      "id": "IslamicPattern",
+      "name": "Islamic Pattern",
+      "category": "pattern",
+      "description": "",
+      "params": null
+    },
+    "CelticKnot": {
+      "id": "CelticKnot",
+      "name": "Celtic Knot",
+      "category": "pattern",
+      "description": "",
+      "params": null
+    },
+    "Circuit": {
+      "id": "Circuit",
+      "name": "Circuit",
+      "category": "pattern",
+      "description": "",
+      "params": null
+    },
+    "FibonacciDot": {
+      "id": "FibonacciDot",
+      "name": "Fibonacci Dot",
+      "category": "pattern",
+      "description": "",
+      "params": null
+    },
+    "CrackedTiles": {
+      "id": "CrackedTiles",
+      "name": "Cracked Tiles",
+      "category": "pattern",
+      "description": "",
+      "params": null
+    },
+    "DotHexStagger": {
+      "id": "DotHexStagger",
+      "name": "Dot Hex Stagger",
+      "category": "pattern",
+      "description": "",
+      "params": null
+    },
+    "RuneRing": {
+      "id": "RuneRing",
+      "name": "Rune Ring",
+      "category": "pattern",
+      "description": "",
+      "params": null
+    },
+    "WovenMesh": {
+      "id": "WovenMesh",
+      "name": "Woven Mesh",
+      "category": "pattern",
+      "description": "",
+      "params": null
+    },
+    "Perforated": {
+      "id": "Perforated",
+      "name": "Perforated",
+      "category": "pattern",
+      "description": "",
+      "params": null
+    },
+    "SnakeDots": {
+      "id": "SnakeDots",
+      "name": "Snake Dots",
+      "category": "pattern",
+      "description": "",
+      "params": null
+    },
+    "DiamondGradient": {
+      "id": "DiamondGradient",
+      "name": "Diamond Gradient",
+      "category": "gradient",
+      "description": "",
+      "params": null
+    },
+    "ShapeGradient": {
+      "id": "ShapeGradient",
+      "name": "Shape Gradient",
+      "category": "gradient",
+      "description": "",
+      "params": null
+    },
+    "SphericalGradient": {
+      "id": "SphericalGradient",
+      "name": "Spherical Gradient",
+      "category": "gradient",
+      "description": "",
+      "params": null
+    },
+    "RingGradient": {
+      "id": "RingGradient",
+      "name": "Ring Gradient",
+      "category": "gradient",
+      "description": "",
+      "params": null
+    },
+    "MultiLinear": {
+      "id": "MultiLinear",
+      "name": "Multi Linear",
+      "category": "gradient",
+      "description": "",
+      "params": null
+    },
+    "ConeGradient": {
+      "id": "ConeGradient",
+      "name": "Cone Gradient",
+      "category": "gradient",
+      "description": "",
+      "params": null
+    },
+    "RadialSteps": {
+      "id": "RadialSteps",
+      "name": "Radial Steps",
+      "category": "gradient",
+      "description": "",
+      "params": null
+    },
+    "Perlin": {
+      "id": "Perlin",
+      "name": "Perlin",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "Simplex": {
+      "id": "Simplex",
+      "name": "Simplex",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "Ridged": {
+      "id": "Ridged",
+      "name": "Ridged",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "Billow": {
+      "id": "Billow",
+      "name": "Billow",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "Curl": {
+      "id": "Curl",
+      "name": "Curl",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "Anisotropic": {
+      "id": "Anisotropic",
+      "name": "Anisotropic",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "Directional": {
+      "id": "Directional",
+      "name": "Directional",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "WhiteNoise": {
+      "id": "WhiteNoise",
+      "name": "White Noise",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "BlueNoise": {
+      "id": "BlueNoise",
+      "name": "Blue Noise",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "WorleyRidge": {
+      "id": "WorleyRidge",
+      "name": "Worley Ridge",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "WorleyBorder": {
+      "id": "WorleyBorder",
+      "name": "Worley Border",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "Gabor": {
+      "id": "Gabor",
+      "name": "Gabor",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "Creased": {
+      "id": "Creased",
+      "name": "Creased",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "Fluid": {
+      "id": "Fluid",
+      "name": "Fluid",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "ReactionDiffusion": {
+      "id": "ReactionDiffusion",
+      "name": "Reaction Diffusion",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "DomainWarp": {
+      "id": "DomainWarp",
+      "name": "Domain Warp",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "Clouds": {
+      "id": "Clouds",
+      "name": "Clouds",
+      "category": "natural",
+      "description": "",
+      "params": null
+    },
+    "Water": {
+      "id": "Water",
+      "name": "Water",
+      "category": "natural",
+      "description": "",
+      "params": null
+    },
+    "Marble": {
+      "id": "Marble",
+      "name": "Marble",
+      "category": "natural",
+      "description": "",
+      "params": null
+    },
+    "Rust": {
+      "id": "Rust",
+      "name": "Rust",
+      "category": "natural",
+      "description": "",
+      "params": null
+    },
+    "DirtGrunge": {
+      "id": "DirtGrunge",
+      "name": "Dirt Grunge",
+      "category": "natural",
+      "description": "",
+      "params": null
+    },
+    "Splotch": {
+      "id": "Splotch",
+      "name": "Splotch",
+      "category": "natural",
+      "description": "",
+      "params": null
+    },
+    "Moss": {
+      "id": "Moss",
+      "name": "Moss",
+      "category": "natural",
+      "description": "",
+      "params": null
+    },
+    "Stone": {
+      "id": "Stone",
+      "name": "Stone",
+      "category": "natural",
+      "description": "",
+      "params": null
+    },
+    "Gravel": {
+      "id": "Gravel",
+      "name": "Gravel",
+      "category": "natural",
+      "description": "",
+      "params": null
+    },
+    "Sand": {
+      "id": "Sand",
+      "name": "Sand",
+      "category": "natural",
+      "description": "",
+      "params": null
+    },
+    "SnowIce": {
+      "id": "SnowIce",
+      "name": "Snow Ice",
+      "category": "natural",
+      "description": "",
+      "params": null
+    },
+    "FurGrass": {
+      "id": "FurGrass",
+      "name": "Fur Grass",
+      "category": "natural",
+      "description": "",
+      "params": null
+    },
+    "Fibers": {
+      "id": "Fibers",
+      "name": "Fibers",
+      "category": "natural",
+      "description": "",
+      "params": null
+    },
+    "Leather": {
+      "id": "Leather",
+      "name": "Leather",
+      "category": "natural",
+      "description": "",
+      "params": null
+    },
+    "Paper": {
+      "id": "Paper",
+      "name": "Paper",
+      "category": "natural",
+      "description": "",
+      "params": null
+    },
+    "Scratch": {
+      "id": "Scratch",
+      "name": "Scratch",
+      "category": "natural",
+      "description": "",
+      "params": null
+    },
+    "Splatter": {
+      "id": "Splatter",
+      "name": "Splatter",
+      "category": "natural",
+      "description": "",
+      "params": null
+    },
+    "ScaleKeratin": {
+      "id": "ScaleKeratin",
+      "name": "Scale Keratin",
+      "category": "natural",
+      "description": "",
+      "params": null
+    },
+    "Tendril": {
+      "id": "Tendril",
+      "name": "Tendril",
+      "category": "natural",
+      "description": "",
+      "params": null
+    },
+    "Glitch": {
+      "id": "Glitch",
+      "name": "Glitch",
+      "category": "digital",
+      "description": "",
+      "params": null
+    },
+    "Hologram": {
+      "id": "Hologram",
+      "name": "Hologram",
+      "category": "digital",
+      "description": "",
+      "params": null
+    },
+    "HudFrame": {
+      "id": "HudFrame",
+      "name": "Hud Frame",
+      "category": "digital",
+      "description": "",
+      "params": null
+    },
+    "DataStream": {
+      "id": "DataStream",
+      "name": "Data Stream",
+      "category": "digital",
+      "description": "",
+      "params": null
+    },
+    "Barcode": {
+      "id": "Barcode",
+      "name": "Barcode",
+      "category": "digital",
+      "description": "",
+      "params": null
+    },
+    "PerspectiveGrid": {
+      "id": "PerspectiveGrid",
+      "name": "Perspective Grid",
+      "category": "digital",
+      "description": "",
+      "params": null
+    },
+    "RandomBlocks": {
+      "id": "RandomBlocks",
+      "name": "Random Blocks",
+      "category": "digital",
+      "description": "",
+      "params": null
+    },
+    "BinaryNoise": {
+      "id": "BinaryNoise",
+      "name": "Binary Noise",
+      "category": "digital",
+      "description": "",
+      "params": null
+    },
+    "ConcentricUI": {
+      "id": "ConcentricUI",
+      "name": "Concentric UI",
+      "category": "digital",
+      "description": "",
+      "params": null
+    },
+    "LightningBranch": {
+      "id": "LightningBranch",
+      "name": "Lightning Branch",
+      "category": "energy",
+      "description": "",
+      "params": null
+    },
+    "Arc": {
+      "id": "Arc",
+      "name": "Arc",
+      "category": "energy",
+      "description": "",
+      "params": null
+    },
+    "ElectricField": {
+      "id": "ElectricField",
+      "name": "Electric Field",
+      "category": "energy",
+      "description": "",
+      "params": null
+    },
+    "EnergyBeam": {
+      "id": "EnergyBeam",
+      "name": "Energy Beam",
+      "category": "energy",
+      "description": "",
+      "params": null
+    },
+    "Trail": {
+      "id": "Trail",
+      "name": "Trail",
+      "category": "energy",
+      "description": "",
+      "params": null
+    },
+    "SpeedLines": {
+      "id": "SpeedLines",
+      "name": "Speed Lines",
+      "category": "energy",
+      "description": "",
+      "params": null
+    },
+    "ImpactCrack": {
+      "id": "ImpactCrack",
+      "name": "Impact Crack",
+      "category": "energy",
+      "description": "",
+      "params": null
+    },
+    "Shatter": {
+      "id": "Shatter",
+      "name": "Shatter",
+      "category": "energy",
+      "description": "",
+      "params": null
+    },
+    "ShockwaveFlat": {
+      "id": "ShockwaveFlat",
+      "name": "Shockwave Flat",
+      "category": "energy",
+      "description": "",
+      "params": null
+    },
+    "MagicCircle": {
+      "id": "MagicCircle",
+      "name": "Magic Circle",
+      "category": "energy",
+      "description": "",
+      "params": null
+    },
+    "Slash": {
+      "id": "Slash",
+      "name": "Slash",
+      "category": "energy",
+      "description": "",
+      "params": null
+    },
+    "Swipe": {
+      "id": "Swipe",
+      "name": "Swipe",
+      "category": "energy",
+      "description": "",
+      "params": null
+    },
+    "ExplosionSpikes": {
+      "id": "ExplosionSpikes",
+      "name": "Explosion Spikes",
+      "category": "energy",
+      "description": "",
+      "params": null
+    },
+    "SmokePuff": {
+      "id": "SmokePuff",
+      "name": "Smoke Puff",
+      "category": "energy",
+      "description": "",
+      "params": null
+    },
+    "FlameShape": {
+      "id": "FlameShape",
+      "name": "Flame Shape",
+      "category": "energy",
+      "description": "",
+      "params": null
+    },
+    "PlasmaBall": {
+      "id": "PlasmaBall",
+      "name": "Plasma Ball",
+      "category": "energy",
+      "description": "",
+      "params": null
+    },
+    "Portal": {
+      "id": "Portal",
+      "name": "Portal",
+      "category": "energy",
+      "description": "",
+      "params": null
+    },
+    "DissolveNoise": {
+      "id": "DissolveNoise",
+      "name": "Dissolve Noise",
+      "category": "energy",
+      "description": "",
+      "params": null
+    },
+    "Fireflies": {
+      "id": "Fireflies",
+      "name": "Fireflies",
+      "category": "energy",
+      "description": "",
+      "params": null
+    },
+    "Starfield": {
+      "id": "Starfield",
+      "name": "Starfield",
+      "category": "energy",
+      "description": "",
+      "params": null
+    },
+    "EnergyRing": {
+      "id": "EnergyRing",
+      "name": "Energy Ring",
+      "category": "energy",
+      "description": "",
+      "params": null
+    },
+    "VortexSpiral": {
+      "id": "VortexSpiral",
+      "name": "Vortex Spiral",
+      "category": "energy",
+      "description": "",
+      "params": null
+    },
+    "MuzzleFlash": {
+      "id": "MuzzleFlash",
+      "name": "Muzzle Flash",
+      "category": "energy",
+      "description": "",
+      "params": null
+    },
+    "FlowMap": {
+      "id": "FlowMap",
+      "name": "Flow Map",
+      "category": "vector",
+      "description": "",
+      "params": null
+    },
+    "TurbulenceMap": {
+      "id": "TurbulenceMap",
+      "name": "Turbulence Map",
+      "category": "vector",
+      "description": "",
+      "params": null
+    },
+    "RadialFlow": {
+      "id": "RadialFlow",
+      "name": "Radial Flow",
+      "category": "vector",
+      "description": "",
+      "params": null
+    },
+    "VortexFlow": {
+      "id": "VortexFlow",
+      "name": "Vortex Flow",
+      "category": "vector",
+      "description": "",
+      "params": null
+    },
+    "DirectionalFlow": {
+      "id": "DirectionalFlow",
+      "name": "Directional Flow",
+      "category": "vector",
+      "description": "",
+      "params": null
+    },
+    "PolarFlow": {
+      "id": "PolarFlow",
+      "name": "Polar Flow",
+      "category": "vector",
+      "description": "",
+      "params": null
+    },
+    "HeightNormal": {
+      "id": "HeightNormal",
+      "name": "Height Normal",
+      "category": "vector",
+      "description": "",
+      "params": null
+    },
+    "VectorWarp": {
+      "id": "VectorWarp",
+      "name": "Vector Warp",
+      "category": "vector",
+      "description": "",
+      "params": null
+    },
+    "Displacement": {
+      "id": "Displacement",
+      "name": "Displacement",
+      "category": "vector",
+      "description": "",
+      "params": null
+    },
+    "PositionGradient": {
+      "id": "PositionGradient",
+      "name": "Position Gradient",
+      "category": "vector",
+      "description": "",
+      "params": null
+    },
+    "ErosionMask": {
+      "id": "ErosionMask",
+      "name": "Erosion Mask",
+      "category": "mask",
+      "description": "",
+      "params": null
+    },
+    "RadialErosion": {
+      "id": "RadialErosion",
+      "name": "Radial Erosion",
+      "category": "mask",
+      "description": "",
+      "params": null
+    },
+    "DissolveEdge": {
+      "id": "DissolveEdge",
+      "name": "Dissolve Edge",
+      "category": "mask",
+      "description": "",
+      "params": null
+    },
+    "SDFShapeMask": {
+      "id": "SDFShapeMask",
+      "name": "SDF Shape Mask",
+      "category": "mask",
+      "description": "",
+      "params": null
+    },
+    "EdgeMask": {
+      "id": "EdgeMask",
+      "name": "Edge Mask",
+      "category": "mask",
+      "description": "",
+      "params": null
+    },
+    "ThicknessMask": {
+      "id": "ThicknessMask",
+      "name": "Thickness Mask",
+      "category": "mask",
+      "description": "",
+      "params": null
+    },
+    "FresnelMask": {
+      "id": "FresnelMask",
+      "name": "Fresnel Mask",
+      "category": "mask",
+      "description": "",
+      "params": null
+    },
+    "GradientRamp": {
+      "id": "GradientRamp",
+      "name": "Gradient Ramp",
+      "category": "mask",
+      "description": "",
+      "params": null
+    },
+    "Moire": {
+      "id": "Moire",
+      "name": "Moire",
+      "category": "pattern",
+      "description": "",
+      "params": null
+    },
+    "Fingerprint": {
+      "id": "Fingerprint",
+      "name": "Fingerprint",
+      "category": "pattern",
+      "description": "",
+      "params": null
+    },
+    "DottedWave": {
+      "id": "DottedWave",
+      "name": "Dotted Wave",
+      "category": "pattern",
+      "description": "",
+      "params": null
+    },
+    "ChevronStripe": {
+      "id": "ChevronStripe",
+      "name": "Chevron Stripe",
+      "category": "pattern",
+      "description": "",
+      "params": null
+    },
+    "CrackedMud": {
+      "id": "CrackedMud",
+      "name": "Cracked Mud",
+      "category": "natural",
+      "description": "",
+      "params": null
+    },
+    "Coral": {
+      "id": "Coral",
+      "name": "Coral",
+      "category": "natural",
+      "description": "",
+      "params": null
+    },
+    "DuneRipple": {
+      "id": "DuneRipple",
+      "name": "Dune Ripple",
+      "category": "natural",
+      "description": "",
+      "params": null
+    },
+    "Bark": {
+      "id": "Bark",
+      "name": "Bark",
+      "category": "natural",
+      "description": "",
+      "params": null
+    },
+    "Silk": {
+      "id": "Silk",
+      "name": "Silk",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "LavaVeins": {
+      "id": "LavaVeins",
+      "name": "Lava Veins",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "Vapor": {
+      "id": "Vapor",
+      "name": "Vapor",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "PixelDissolve": {
+      "id": "PixelDissolve",
+      "name": "Pixel Dissolve",
+      "category": "digital",
+      "description": "",
+      "params": null
+    },
+    "DiodeGrid": {
+      "id": "DiodeGrid",
+      "name": "Diode Grid",
+      "category": "digital",
+      "description": "",
+      "params": null
+    },
+    "SlotVent": {
+      "id": "SlotVent",
+      "name": "Slot Vent",
+      "category": "digital",
+      "description": "",
+      "params": null
+    },
+    "ChargeGather": {
+      "id": "ChargeGather",
+      "name": "Charge Gather",
+      "category": "energy",
+      "description": "",
+      "params": null
+    },
+    "PulseRings": {
+      "id": "PulseRings",
+      "name": "Pulse Rings",
+      "category": "energy",
+      "description": "",
+      "params": null
+    },
+    "Honeycomb": {
+      "id": "Honeycomb",
+      "name": "Honeycomb",
+      "category": "pattern",
+      "description": "",
+      "params": null
+    },
+    "ScreenTone": {
+      "id": "ScreenTone",
+      "name": "Screen Tone",
+      "category": "pattern",
+      "description": "",
+      "params": null
+    },
+    "ChainArmor": {
+      "id": "ChainArmor",
+      "name": "Chain Armor",
+      "category": "pattern",
+      "description": "",
+      "params": null
+    },
+    "ConveyorArrows": {
+      "id": "ConveyorArrows",
+      "name": "Conveyor Arrows",
+      "category": "pattern",
+      "description": "",
+      "params": null
+    },
+    "RustPatch": {
+      "id": "RustPatch",
+      "name": "Rust Patch",
+      "category": "natural",
+      "description": "",
+      "params": null
+    },
+    "WeatheredPaint": {
+      "id": "WeatheredPaint",
+      "name": "Weathered Paint",
+      "category": "natural",
+      "description": "",
+      "params": null
+    },
+    "Sediment": {
+      "id": "Sediment",
+      "name": "Sediment",
+      "category": "natural",
+      "description": "",
+      "params": null
+    },
+    "FrostFern": {
+      "id": "FrostFern",
+      "name": "Frost Fern",
+      "category": "natural",
+      "description": "",
+      "params": null
+    },
+    "AnisoBrushed": {
+      "id": "AnisoBrushed",
+      "name": "Aniso Brushed",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "FiberPaper": {
+      "id": "FiberPaper",
+      "name": "Fiber Paper",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "InkBleed": {
+      "id": "InkBleed",
+      "name": "Ink Bleed",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "DataCode": {
+      "id": "DataCode",
+      "name": "Data Code",
+      "category": "digital",
+      "description": "",
+      "params": null
+    },
+    "Datamosh": {
+      "id": "Datamosh",
+      "name": "Datamosh",
+      "category": "digital",
+      "description": "",
+      "params": null
+    },
+    "RadarSweep": {
+      "id": "RadarSweep",
+      "name": "Radar Sweep",
+      "category": "digital",
+      "description": "",
+      "params": null
+    },
+    "IonStorm": {
+      "id": "IonStorm",
+      "name": "Ion Storm",
+      "category": "energy",
+      "description": "",
+      "params": null
+    },
+    "GeyserBurst": {
+      "id": "GeyserBurst",
+      "name": "Geyser Burst",
+      "category": "energy",
+      "description": "",
+      "params": null
+    },
+    "SunburstRays": {
+      "id": "SunburstRays",
+      "name": "Sunburst Rays",
+      "category": "pattern",
+      "description": "",
+      "params": null
+    },
+    "GearTeeth": {
+      "id": "GearTeeth",
+      "name": "Gear Teeth",
+      "category": "pattern",
+      "description": "",
+      "params": null
+    },
+    "ContourLines": {
+      "id": "ContourLines",
+      "name": "Contour Lines",
+      "category": "pattern",
+      "description": "",
+      "params": null
+    },
+    "GridMosaic": {
+      "id": "GridMosaic",
+      "name": "Grid Mosaic",
+      "category": "pattern",
+      "description": "",
+      "params": null
+    },
+    "SnakeSkin": {
+      "id": "SnakeSkin",
+      "name": "Snake Skin",
+      "category": "natural",
+      "description": "",
+      "params": null
+    },
+    "PebbleField": {
+      "id": "PebbleField",
+      "name": "Pebble Field",
+      "category": "natural",
+      "description": "",
+      "params": null
+    },
+    "CharredCoal": {
+      "id": "CharredCoal",
+      "name": "Charred Coal",
+      "category": "natural",
+      "description": "",
+      "params": null
+    },
+    "AshDeposit": {
+      "id": "AshDeposit",
+      "name": "Ash Deposit",
+      "category": "natural",
+      "description": "",
+      "params": null
+    },
+    "GrainNoise": {
+      "id": "GrainNoise",
+      "name": "Grain Noise",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "CellularNoise": {
+      "id": "CellularNoise",
+      "name": "Cellular Noise",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "PowderNoise": {
+      "id": "PowderNoise",
+      "name": "Powder Noise",
+      "category": "noise",
+      "description": "",
+      "params": null
+    },
+    "QrBlocks": {
+      "id": "QrBlocks",
+      "name": "Qr Blocks",
+      "category": "digital",
+      "description": "",
+      "params": null
+    },
+    "RasterScan": {
+      "id": "RasterScan",
+      "name": "Raster Scan",
+      "category": "digital",
+      "description": "",
+      "params": null
+    },
+    "LedBar": {
+      "id": "LedBar",
+      "name": "Led Bar",
+      "category": "digital",
+      "description": "",
+      "params": null
+    },
+    "AuroraVeil": {
+      "id": "AuroraVeil",
+      "name": "Aurora Veil",
+      "category": "energy",
+      "description": "",
+      "params": null
+    },
+    "AuraPulse": {
+      "id": "AuraPulse",
+      "name": "Aura Pulse",
+      "category": "energy",
+      "description": "",
+      "params": null
+    },
+    "RibbonFade": {
+      "id": "RibbonFade",
+      "name": "Ribbon Fade",
+      "category": "trail",
+      "description": "",
+      "params": null
+    },
+    "RibbonTaper": {
+      "id": "RibbonTaper",
+      "name": "Ribbon Taper",
+      "category": "trail",
+      "description": "",
+      "params": null
+    },
+    "RibbonCore": {
+      "id": "RibbonCore",
+      "name": "Ribbon Core",
+      "category": "trail",
+      "description": "",
+      "params": null
+    },
+    "RibbonStreak": {
+      "id": "RibbonStreak",
+      "name": "Ribbon Streak",
+      "category": "trail",
+      "description": "",
+      "params": null
+    },
+    "RibbonFilament": {
+      "id": "RibbonFilament",
+      "name": "Ribbon Filament",
+      "category": "trail",
+      "description": "",
+      "params": null
+    },
+    "CometRibbon": {
+      "id": "CometRibbon",
+      "name": "Comet Ribbon",
+      "category": "trail",
+      "description": "",
+      "params": null
+    },
+    "LightSaber": {
+      "id": "LightSaber",
+      "name": "Light Saber",
+      "category": "trail",
+      "description": "",
+      "params": null
+    },
+    "FlameRibbon": {
+      "id": "FlameRibbon",
+      "name": "Flame Ribbon",
+      "category": "trail",
+      "description": "",
+      "params": null
+    },
+    "HazeRibbon": {
+      "id": "HazeRibbon",
+      "name": "Haze Ribbon",
+      "category": "trail",
+      "description": "",
+      "params": null
+    },
+    "EmberRibbon": {
+      "id": "EmberRibbon",
+      "name": "Ember Ribbon",
+      "category": "trail",
+      "description": "",
+      "params": null
+    },
+    "ScimitarRibbon": {
+      "id": "ScimitarRibbon",
+      "name": "Scimitar Ribbon",
+      "category": "trail",
+      "description": "",
+      "params": null
+    },
+    "ClawRake": {
+      "id": "ClawRake",
+      "name": "Claw Rake",
+      "category": "trail",
+      "description": "",
+      "params": null
+    },
+    "RibbonWave": {
+      "id": "RibbonWave",
+      "name": "Ribbon Wave",
+      "category": "trail",
+      "description": "",
+      "params": null
+    },
+    "RibbonWake": {
+      "id": "RibbonWake",
+      "name": "Ribbon Wake",
+      "category": "trail",
+      "description": "",
+      "params": null
+    },
+    "WindStreak": {
+      "id": "WindStreak",
+      "name": "Wind Streak",
+      "category": "trail",
+      "description": "",
+      "params": null
+    },
+    "RibbonSpark": {
+      "id": "RibbonSpark",
+      "name": "Ribbon Spark",
+      "category": "trail",
+      "description": "",
+      "params": null
+    },
+    "SigilFrame": {
+      "id": "SigilFrame",
+      "name": "Sigil Frame",
+      "category": "rune",
+      "description": "",
+      "params": null
+    },
+    "DialMarks": {
+      "id": "DialMarks",
+      "name": "Dial Marks",
+      "category": "rune",
+      "description": "",
+      "params": null
+    },
+    "SpokeWheel": {
+      "id": "SpokeWheel",
+      "name": "Spoke Wheel",
+      "category": "rune",
+      "description": "",
+      "params": null
+    },
+    "GeoSeal": {
+      "id": "GeoSeal",
+      "name": "Geo Seal",
+      "category": "rune",
+      "description": "",
+      "params": null
+    },
+    "AstralLock": {
+      "id": "AstralLock",
+      "name": "Astral Lock",
+      "category": "rune",
+      "description": "",
+      "params": null
+    },
+    "QuadWard": {
+      "id": "QuadWard",
+      "name": "Quad Ward",
+      "category": "rune",
+      "description": "",
+      "params": null
+    },
+    "WebSigil": {
+      "id": "WebSigil",
+      "name": "Web Sigil",
+      "category": "rune",
+      "description": "",
+      "params": null
+    },
+    "GlyphWheel": {
+      "id": "GlyphWheel",
+      "name": "Glyph Wheel",
+      "category": "rune",
+      "description": "",
+      "params": null
+    },
+    "ScriptBand": {
+      "id": "ScriptBand",
+      "name": "Script Band",
+      "category": "rune",
+      "description": "",
+      "params": null
+    },
+    "CodeSigil": {
+      "id": "CodeSigil",
+      "name": "Code Sigil",
+      "category": "rune",
+      "description": "",
+      "params": null
+    },
+    "FlameSeal": {
+      "id": "FlameSeal",
+      "name": "Flame Seal",
+      "category": "rune",
+      "description": "",
+      "params": null
+    },
+    "FrostSigil": {
+      "id": "FrostSigil",
+      "name": "Frost Sigil",
+      "category": "rune",
+      "description": "",
+      "params": null
+    },
+    "ArcaneField": {
+      "id": "ArcaneField",
+      "name": "Arcane Field",
+      "category": "rune",
+      "description": "",
+      "params": null
+    },
+    "SummonArray": {
+      "id": "SummonArray",
+      "name": "Summon Array",
+      "category": "rune",
+      "description": "",
+      "params": null
+    },
+    "VortexGate": {
+      "id": "VortexGate",
+      "name": "Vortex Gate",
+      "category": "rune",
+      "description": "",
+      "params": null
+    },
+    "AnamorphicFlare": {
+      "id": "AnamorphicFlare",
+      "name": "Anamorphic Flare",
+      "category": "radial",
+      "description": "",
+      "params": null
+    },
+    "RadialWave": {
+      "id": "RadialWave",
+      "name": "Radial Wave",
+      "category": "radial",
+      "description": "",
+      "params": null
+    },
+    "Metaballs": {
+      "id": "Metaballs",
+      "name": "Metaballs",
+      "category": "shape",
+      "description": "",
+      "params": null
+    },
+    "GlintSpark": {
+      "id": "GlintSpark",
+      "name": "Glint Spark",
+      "category": "shape",
+      "description": "",
+      "params": null
+    },
+    "StainedGlass": {
+      "id": "StainedGlass",
+      "name": "Stained Glass",
+      "category": "pattern",
+      "description": "",
+      "params": null
+    },
+    "Camo": {
+      "id": "Camo",
+      "name": "Camo",
+      "category": "pattern",
+      "description": "",
+      "params": null
+    },
+    "Sierpinski": {
+      "id": "Sierpinski",
+      "name": "Sierpinski",
+      "category": "pattern",
+      "description": "",
+      "params": null
+    },
+    "Terrazzo": {
+      "id": "Terrazzo",
+      "name": "Terrazzo",
+      "category": "pattern",
+      "description": "",
+      "params": null
+    },
+    "Snowflake": {
+      "id": "Snowflake",
+      "name": "Snowflake",
+      "category": "natural",
+      "description": "",
+      "params": null
+    },
+    "LensDirt": {
+      "id": "LensDirt",
+      "name": "Lens Dirt",
+      "category": "natural",
+      "description": "",
+      "params": null
+    },
+    "RainGlass": {
+      "id": "RainGlass",
+      "name": "Rain Glass",
+      "category": "natural",
+      "description": "",
+      "params": null
+    },
+    "HammeredMetal": {
+      "id": "HammeredMetal",
+      "name": "Hammered Metal",
+      "category": "natural",
+      "description": "",
+      "params": null
+    },
+    "ShieldHex": {
+      "id": "ShieldHex",
+      "name": "Shield Hex",
+      "category": "energy",
+      "description": "",
+      "params": null
+    },
+    "PyroBurst": {
+      "id": "PyroBurst",
+      "name": "Pyro Burst",
+      "category": "energy",
+      "description": "",
+      "params": null
+    },
+    "LensBlur": {
+      "id": "LensBlur",
+      "name": "Lens Blur",
+      "category": "radial",
+      "description": "",
+      "params": null
+    },
+    "ChromaticEdge": {
+      "id": "ChromaticEdge",
+      "name": "Chromatic Edge",
+      "category": "radial",
+      "description": "",
+      "params": null
+    },
+    "ArrowHead": {
+      "id": "ArrowHead",
+      "name": "Arrow Head",
+      "category": "shape",
+      "description": "",
+      "params": null
+    },
+    "PuzzlePiece": {
+      "id": "PuzzlePiece",
+      "name": "Puzzle Piece",
+      "category": "shape",
+      "description": "",
+      "params": null
+    },
+    "Plaid": {
+      "id": "Plaid",
+      "name": "Plaid",
+      "category": "pattern",
+      "description": "",
+      "params": null
+    },
+    "Seigaiha": {
+      "id": "Seigaiha",
+      "name": "Seigaiha",
+      "category": "pattern",
+      "description": "",
+      "params": null
+    },
+    "Maze": {
+      "id": "Maze",
+      "name": "Maze",
+      "category": "pattern",
+      "description": "",
+      "params": null
+    },
+    "Guilloche": {
+      "id": "Guilloche",
+      "name": "Guilloche",
+      "category": "pattern",
+      "description": "",
+      "params": null
+    },
+    "SaltFlat": {
+      "id": "SaltFlat",
+      "name": "Salt Flat",
+      "category": "natural",
+      "description": "",
+      "params": null
+    },
+    "Feather": {
+      "id": "Feather",
+      "name": "Feather",
+      "category": "natural",
+      "description": "",
+      "params": null
+    },
+    "Asphalt": {
+      "id": "Asphalt",
+      "name": "Asphalt",
+      "category": "natural",
+      "description": "",
+      "params": null
+    },
+    "Travertine": {
+      "id": "Travertine",
+      "name": "Travertine",
+      "category": "natural",
+      "description": "",
+      "params": null
+    },
+    "WaveformBar": {
+      "id": "WaveformBar",
+      "name": "Waveform Bar",
+      "category": "digital",
+      "description": "",
+      "params": null
+    },
+    "PixelSort": {
+      "id": "PixelSort",
+      "name": "Pixel Sort",
+      "category": "digital",
+      "description": "",
+      "params": null
+    },
+    "HexData": {
+      "id": "HexData",
+      "name": "Hex Data",
+      "category": "digital",
+      "description": "",
+      "params": null
+    },
+    "TeslaCoil": {
+      "id": "TeslaCoil",
+      "name": "Tesla Coil",
+      "category": "energy",
+      "description": "",
+      "params": null
+    },
+    "IonOrb": {
+      "id": "IonOrb",
+      "name": "Ion Orb",
+      "category": "energy",
+      "description": "",
+      "params": null
+    },
+    "Singularity": {
+      "id": "Singularity",
+      "name": "Singularity",
+      "category": "energy",
+      "description": "",
+      "params": null
+    }
+  },
+  "models": {
+    "vfx-sheet": {
+      "id": "vfx-sheet",
+      "name": "Blade Trail Mesh",
+      "presets": [
+        {
+          "id": "cross",
+          "name": "Crossed double planes"
+        },
+        {
+          "id": "ring",
+          "name": "Ring-shaped polygon"
+        },
+        {
+          "id": "half",
+          "name": "Half-ring plane"
+        },
+        {
+          "id": "vertical",
+          "name": "Vertical Arc Band"
+        },
+        {
+          "id": "folded",
+          "name": "Corner Arc Ribbon"
+        },
+        {
+          "id": "taper",
+          "name": "Narrow faces"
+        }
+      ],
+      "defaults": {}
+    },
+    "primitive": {
+      "id": "primitive",
+      "name": "Base form",
+      "presets": [
+        {
+          "id": "box",
+          "name": "Cube"
+        },
+        {
+          "id": "plane",
+          "name": "Thin Plate"
+        },
+        {
+          "id": "ground",
+          "name": "Ground"
+        },
+        {
+          "id": "rock",
+          "name": "Stone"
+        }
+      ],
+      "defaults": {}
+    },
+    "spline-model": {
+      "id": "spline-model",
+      "name": "Texture Spline Modeling",
+      "presets": [],
+      "defaults": {}
+    },
+    "absorption-lines": {
+      "id": "absorption-lines",
+      "name": "Absorb lines",
+      "presets": [
+        {
+          "id": "absorption-lines",
+          "name": "Absorb lines"
+        }
+      ],
+      "defaults": {}
+    },
+    "winding-vines": {
+      "id": "winding-vines",
+      "name": "Winding vines",
+      "presets": [
+        {
+          "id": "winding-vines",
+          "name": "Winding vines"
+        }
+      ],
+      "defaults": {}
+    },
+    "earth-spikes": {
+      "id": "earth-spikes",
+      "name": "Spikes emerging from the ground",
+      "presets": [
+        {
+          "id": "earth-spikes",
+          "name": "Spikes emerging from the ground"
+        },
+        {
+          "id": "radial-earth-spikes",
+          "name": "Spread Ground Spikes"
+        },
+        {
+          "id": "earth-spike-single",
+          "name": "Single ground spike"
+        }
+      ],
+      "defaults": {}
+    },
+    "basic-geometry": {
+      "id": "basic-geometry",
+      "name": "Basic geometry",
+      "presets": [
+        {
+          "id": "plane",
+          "name": "Plane Plane"
+        },
+        {
+          "id": "box",
+          "name": "Cube Box"
+        },
+        {
+          "id": "uv-sphere",
+          "name": "UV Sphere"
+        },
+        {
+          "id": "icosphere",
+          "name": "Icosphere"
+        },
+        {
+          "id": "cylinder",
+          "name": "Cylinder"
+        },
+        {
+          "id": "cone",
+          "name": "Cone"
+        },
+        {
+          "id": "frustum",
+          "name": "Frustum"
+        },
+        {
+          "id": "capsule",
+          "name": "Capsule"
+        },
+        {
+          "id": "torus",
+          "name": "Torus"
+        },
+        {
+          "id": "disc",
+          "name": "Disk"
+        },
+        {
+          "id": "ring",
+          "name": "Planar ring"
+        },
+        {
+          "id": "hemisphere",
+          "name": "Hemisphere"
+        },
+        {
+          "id": "tube",
+          "name": "Hollow Pipe"
+        },
+        {
+          "id": "pyramid",
+          "name": "Pyramid"
+        },
+        {
+          "id": "prism",
+          "name": "Prism"
+        },
+        {
+          "id": "wedge",
+          "name": "Wedge"
+        }
+      ],
+      "defaults": {}
+    },
+    "radial-shell": {
+      "id": "radial-shell",
+      "name": "Revolve thin shell",
+      "presets": [
+        {
+          "id": "flame-crown",
+          "name": "Flame Crown"
+        },
+        {
+          "id": "water-bowl",
+          "name": "Splash Bowl"
+        },
+        {
+          "id": "water-crown",
+          "name": "Crown Splash"
+        },
+        {
+          "id": "spike-shell",
+          "name": "Spiked shell"
+        },
+        {
+          "id": "dome-shield",
+          "name": "Dome Cover"
+        },
+        {
+          "id": "arc-shield",
+          "name": "Arced shield"
+        },
+        {
+          "id": "funnel",
+          "name": "Funnel Shell"
+        },
+        {
+          "id": "cone-beam",
+          "name": "Conical Beam Shell"
+        },
+        {
+          "id": "sound-shell",
+          "name": "Sound-wave arc shell"
+        },
+        {
+          "id": "smoke-shell",
+          "name": "Bulging Smoke Shell"
+        },
+        {
+          "id": "energy-ripple",
+          "name": "Energy Ripple Shell"
+        },
+        {
+          "id": "profile-ring-slash",
+          "name": "Arced ring slash"
+        }
+      ],
+      "defaults": {}
+    },
+    "spiral-ribbon": {
+      "id": "spiral-ribbon",
+      "name": "Spiral band",
+      "presets": [
+        {
+          "id": "twisted-flame",
+          "name": "Distorted Flame Ribbon"
+        },
+        {
+          "id": "air-spiral",
+          "name": "Airflow spiral ribbon"
+        },
+        {
+          "id": "multi-spiral",
+          "name": "Multiple air streams"
+        },
+        {
+          "id": "tornado-ribbon",
+          "name": "Spiral tornado"
+        },
+        {
+          "id": "twisted-halo",
+          "name": "Twisted Halo"
+        },
+        {
+          "id": "healing-ribbons",
+          "name": "Heal Double Band"
+        }
+      ],
+      "defaults": {}
+    },
+    "crystal": {
+      "id": "crystal",
+      "name": "Crystals and rock pillars",
+      "presets": [
+        {
+          "id": "ice-spike",
+          "name": "Ice cone"
+        },
+        {
+          "id": "rock-pillar",
+          "name": "Rock Pillar"
+        },
+        {
+          "id": "angular-rock",
+          "name": "Faceted rock"
+        },
+        {
+          "id": "crystal-column",
+          "name": "Crystal Column"
+        },
+        {
+          "id": "wood-spike",
+          "name": "Splintered wooden spike"
+        },
+        {
+          "id": "glass-shard",
+          "name": "Glass shards"
+        }
+      ],
+      "defaults": {}
+    },
+    "branch": {
+      "id": "branch",
+      "name": "Branch Path",
+      "presets": [
+        {
+          "id": "branch-lightning",
+          "name": "Branching Lightning"
+        },
+        {
+          "id": "lightning-strip",
+          "name": "Polyline Electric Ribbon"
+        },
+        {
+          "id": "vine-roots",
+          "name": "Branching Vine"
+        },
+        {
+          "id": "ground-crack",
+          "name": "Narrow fissure strip"
+        }
+      ],
+      "defaults": {}
+    },
+    "lightning-mesh": {
+      "id": "lightning-mesh",
+      "name": "Multi-level lightning mesh",
+      "presets": [
+        {
+          "id": "hda-lightning-mesh",
+          "name": "Multi-level lightning \u00b7 Curve Mesh"
+        },
+        {
+          "id": "hda-lightning-trunk",
+          "name": "Lightning main branch \u00b7 Curve Mesh"
+        }
+      ],
+      "defaults": {}
+    },
+    "outline": {
+      "id": "outline",
+      "name": "Outline piece",
+      "presets": [
+        {
+          "id": "star",
+          "name": "Multi-point star"
+        },
+        {
+          "id": "star-frame",
+          "name": "Hollow Star Frame"
+        },
+        {
+          "id": "leaf",
+          "name": "Pointed leaf"
+        },
+        {
+          "id": "feather",
+          "name": "Feather Vane"
+        },
+        {
+          "id": "wing",
+          "name": "Arced wing"
+        },
+        {
+          "id": "card",
+          "name": "Rounded Card"
+        },
+        {
+          "id": "heart",
+          "name": "Heart"
+        },
+        {
+          "id": "arrow",
+          "name": "Direction arrow"
+        },
+        {
+          "id": "petal",
+          "name": "Single petal"
+        },
+        {
+          "id": "flash",
+          "name": "Four-Point Starburst"
+        },
+        {
+          "id": "gear",
+          "name": "Gear"
+        }
+      ],
+      "defaults": {}
+    },
+    "surface-patch": {
+      "id": "surface-patch",
+      "name": "Deformed Mesh Faces",
+      "presets": [
+        {
+          "id": "noise-plane",
+          "name": "Noise ground"
+        },
+        {
+          "id": "cloth",
+          "name": "Draped fabric"
+        },
+        {
+          "id": "flag",
+          "name": "Fluttering Flag"
+        },
+        {
+          "id": "confetti",
+          "name": "Curved colored flakes"
+        },
+        {
+          "id": "web-sheet",
+          "name": "Bulging Web Surface"
+        },
+        {
+          "id": "twisted-sheet",
+          "name": "Twist Faces"
+        },
+        {
+          "id": "curved-wall",
+          "name": "Curved wall"
+        }
+      ],
+      "defaults": {}
+    },
+    "sweep": {
+      "id": "sweep",
+      "name": "Curve Sweep",
+      "presets": [
+        {
+          "id": "curved-trail",
+          "name": "Arc trail"
+        },
+        {
+          "id": "cable",
+          "name": "Spiral cable"
+        },
+        {
+          "id": "energy-projectile",
+          "name": "Energy Projectile Shell"
+        }
+      ],
+      "defaults": {}
+    },
+    "assembly": {
+      "id": "assembly",
+      "name": "Combine and Arrange",
+      "presets": [
+        {
+          "id": "ice-cluster",
+          "name": "Ice crystal cluster"
+        },
+        {
+          "id": "radial-burst",
+          "name": "Radiating explosion shards"
+        },
+        {
+          "id": "cross-beam",
+          "name": "Cross beam"
+        },
+        {
+          "id": "layered-halo",
+          "name": "Stacked Halo"
+        },
+        {
+          "id": "segmented-ring",
+          "name": "Segmented Ring"
+        },
+        {
+          "id": "muzzle-flash",
+          "name": "Muzzle Rays"
+        },
+        {
+          "id": "shard-scatter",
+          "name": "Fragment scattering"
+        },
+        {
+          "id": "petal-flower",
+          "name": "Multi-layer petals"
+        },
+        {
+          "id": "simple-wings",
+          "name": "Mirror Simple Wing"
+        },
+        {
+          "id": "chain",
+          "name": "Alternate links"
+        },
+        {
+          "id": "card-cloud",
+          "name": "Polygon Cluster"
+        },
+        {
+          "id": "magic-circle",
+          "name": "Concentric magic circle"
+        }
+      ],
+      "defaults": {}
+    },
+    "path-shape": {
+      "id": "path-shape",
+      "name": "Path and profile",
+      "presets": [
+        {
+          "id": "free-ribbon",
+          "name": "Free Curve Strip"
+        },
+        {
+          "id": "cross-free-ribbon",
+          "name": "Cross freeform curve strip"
+        },
+        {
+          "id": "path-tube",
+          "name": "Curve Path Tube"
+        },
+        {
+          "id": "profile-shell",
+          "name": "Custom Profile Shell"
+        },
+        {
+          "id": "profile-tornado",
+          "name": "Waisted Tornado"
+        },
+        {
+          "id": "ice-array",
+          "name": "Icicles Along Curve"
+        },
+        {
+          "id": "feather-array",
+          "name": "Feathers Along Curve"
+        },
+        {
+          "id": "chain-array",
+          "name": "Curve Chain"
+        }
+      ],
+      "defaults": {}
+    },
+    "feature-templates": {
+      "id": "feature-templates",
+      "name": "Element Shape Template",
+      "presets": [
+        {
+          "id": "honeycomb-shield",
+          "name": "Honeycomb shield"
+        },
+        {
+          "id": "closing-flames",
+          "name": "Gather Flames"
+        },
+        {
+          "id": "rolled-wave",
+          "name": "Curling Wave"
+        },
+        {
+          "id": "raised-ground",
+          "name": "Uplifted ground slab"
+        }
+      ],
+      "defaults": {}
+    }
+  }
+}
