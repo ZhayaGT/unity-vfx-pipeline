@@ -52,6 +52,8 @@ unity-vfx-pipeline/
    Salin `.agents/rules/unity-vfx.md` ke `.agents/rules/unity-vfx.md` di proyek Unity Anda agar agen tidak pernah memakai `rql-query`/`rql-mutate` secara granular ke `ParticleSystem`.
 6. **Siapkan Cache Folder di Unity**:
    Buat folder `Assets/VFX/_GeneratedCache/` di proyek Unity Anda. `VFXAssetPostprocessor` otomatis mengatur import texture (`_mask`/`_noise` non-sRGB repeat, glow clamp) dan `isReadable = true` pada mesh FBX/GLB.
+7. **Opsional (Untuk Referensi Link YouTube / Video `.mp4`/`.webm`)**:
+   Pastikan `yt-dlp` dan `ffmpeg` tersedia di `PATH` agar `vfx_cli.py prep --url <link>` bisa mengunduh stream low-res dan mengekstrak *burst keyframe* otomatis (Windows: `winget install yt-dlp.yt-dlp Gyan.FFmpeg`).
 
 ## Menjalankan Test Python
 
